@@ -7,10 +7,10 @@ How to use
 To run a command run ``git ignore COMMAND [OPTIONS]``, where _COMMAND_ is one of the commands described below and _OPTIONS_ are the command related options.     
 This tool provides the following commands :     
 *    [help](wiki/help---usage) : displays the help message    
-*    [version](wiki/version) : displays the tool version    
-*    [update](wiki/update) : updates the tool and its submodules to their last up to date version     
-*    [list](wiki/list) : lists all available ignore patterns     
-*    [create](wiki/create) : creates a git ignore file     
-*    [remove](wiki/remove) : removes a git ignore file     
-*    [add](wiki/add) : adds ignore patterns to an existing ignore file      
-*    [delete](wiki/delete) : deletes ignore patterns from an existing ignore file      
+*    [version](wiki/version---usage) : displays the tool version    
+*    [update](wiki/update---usage) : updates the tool and its submodules to their last up to date version     
+*    [list](wiki/list---usage) : lists all available ignore patterns     
+*    [create](wiki/create---usage) : creates a git ignore file     
+*    [remove](wiki/remove---usage) : removes a git ignore file     
+*    [add](wiki/add---usage) : adds ignore patterns to an existing ignore file      
+*    [delete](wiki/delete---usage) : deletes ignore patterns from an existing ignore file      
