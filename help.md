@@ -1,8 +1,4 @@
 Usage
-=====
-Display the main help
----------------------
-``git ignore help``     
-Display contextual help
------------------------
-``git ignore <subcommand> help``     
+-----
+*     displays main help : ``git ignore help``     
+*     displays contextual help : ``git ignore <subcommand> help``     
