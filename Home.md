@@ -10,6 +10,7 @@ This tool provides the following commands :
 *    [version](wiki/version---usage) : displays the tool version    
 *    [update](wiki/update---usage) : updates the tool and its submodules to their last up to date version     
 *    [list](wiki/list---usage) : lists all available ignore patterns     
+*    [see](wiki/see---usage) : displays the content of one or more patterns     
 *    [create](wiki/create---usage) : creates a git ignore file     
 *    [remove](wiki/remove---usage) : removes a git ignore file     
 *    [add](wiki/add---usage) : adds ignore patterns to an existing ignore file      
