@@ -1,4 +1,4 @@
-###Displays main help
+###Display main help
 ``git ignore help``     
-###Displays contextual help
+###Display contextual help
 ``git ignore <subcommand> help``     
