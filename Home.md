@@ -6,7 +6,7 @@ How to use
 ==========
 To run a command run ``git ignore COMMAND [OPTIONS]``, where _COMMAND_ is one of the commands described below and _OPTIONS_ are the command related options.     
 This tool provides the following commands :     
-*    [help](wiki/help) : displays the help message    
+*    [help](wiki/help%20usage) : displays the help message    
 *    [version](wiki/version) : displays the tool version    
 *    [update](wiki/update) : updates the tool and its submodules to their last up to date version     
 *    [list](wiki/list) : lists all available ignore patterns     
