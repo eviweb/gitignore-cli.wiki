@@ -9,4 +9,4 @@ Removes one or more patterns from the specified .gitignore
       
 pattern names are the one listed using `git ignore list` command and are case sensitive.      
      
-**This can only remove patterns added by this tool !!!***
+**This can only remove patterns added by this tool !!!**
