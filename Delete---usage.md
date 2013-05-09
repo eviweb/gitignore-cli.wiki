@@ -7,6 +7,6 @@ Removes one or more patterns from the specified .gitignore
 *     `<file>` : the .gitignore file to treat
 *     `<pattern1>[,<pattern2>,...]` : comma separated list of pattern names to remove
       
-pattern names are the one listed using `git ignore list` command and are case sensitive.      
+pattern names are the ones listed using `git ignore list` command and are case sensitive.      
      
 **This can only remove patterns added by this tool !!!**
