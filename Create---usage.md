@@ -10,6 +10,6 @@ In its simplest form, it creates an empty `.gitignore` file in the current direc
      
 ###List of patterns
 you can specify a comma separated list of patterns to include in the generated file.     
-The pattern names are the one displayed by the `git ignore list` command.    
+The pattern names are the ones displayed by the `git ignore list` command.    
     
 **Be aware that pattern names are case sensitive**    
