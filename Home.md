@@ -15,3 +15,5 @@ This tool provides the following commands :
 *    [remove](wiki/remove---usage) : removes a git ignore file     
 *    [add](wiki/add---usage) : adds ignore patterns to an existing ignore file      
 *    [delete](wiki/delete---usage) : deletes ignore patterns from an existing ignore file      
+*    [register](wiki/register---usage) : registers a local repository of ignore patterns      
+*    [unregister](wiki/unregister---usage) : unregisters a local repository of ignore patterns      
