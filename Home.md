@@ -17,3 +17,9 @@ This tool provides the following commands :
 *    [delete](wiki/delete---usage) : deletes ignore patterns from an existing ignore file      
 *    [register](wiki/register---usage) : registers a local repository of ignore patterns      
 *    [unregister](wiki/unregister---usage) : unregisters a local repository of ignore patterns      
+     
+Information
+===========
+During the first use a subfolder `./config` is created under the root directory of your local `gitignore-cli`.     
+This folder is used to host some configuration files.     
+Config files, just like the config folder itself are not tracked by git.    
