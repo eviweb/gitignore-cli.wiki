@@ -16,7 +16,7 @@ This tool provides the following commands :
 *    [refresh](wiki/refresh---usage) : refreshes some already set ignore patterns in an existing ignore file      
 *    [register](wiki/register---usage) : registers a local repository of ignore patterns      
 *    [unregister](wiki/unregister---usage) : unregisters a local repository of ignore patterns      
-*    [edit](wiki/edit---usage) : open an existing git ignore file with the default editor     
+*    [edit](wiki/Edit---usage) : open an existing git ignore file with the default editor     
 *    [view](wiki/view---usage) : display the content of an existing git ignore file      
      
 ###Information
