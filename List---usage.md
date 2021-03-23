@@ -1,4 +1,4 @@
-###List all available patterns
+### List all available patterns
 ``git ignore list [-1]``     
      
 without the option, the command displays a formatted (`ls` like) list of all available patterns     
