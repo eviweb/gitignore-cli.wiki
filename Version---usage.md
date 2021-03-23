@@ -1,2 +1,2 @@
-###Show the current version
+### Show the current version
 ``git ignore version``    
