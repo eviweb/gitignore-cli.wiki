@@ -4,9 +4,9 @@
 In its simplest form, it creates an empty `.gitignore` file in the current directory.    
 
 ### Available options
-*     `-f` flag : force the replacement of an existing .gitignore file     
-*     `-g` flag : create a global .gitignore file by running `git config --global core.excludesfile <file>`     
-*     `-d <directory>` : specify the target directory in which create the file     
+* `-f` flag : force the replacement of an existing .gitignore file     
+* `-g` flag : create a global .gitignore file by running `git config --global core.excludesfile <file>`     
+* `-d <directory>` : specify the target directory in which create the file     
      
 ### List of patterns
 you can specify a comma separated list of patterns to include in the generated file.     
