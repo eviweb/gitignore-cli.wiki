@@ -4,7 +4,7 @@
 Adds one or more patterns to the specified .gitignore     
      
 ### Parameters
-*     `<file>` : the .gitignore file to populate
-*     `<pattern1>[,<pattern2>,...]` : comma separated list of pattern names to add
+* `<file>` : the .gitignore file to populate
+* `<pattern1>[,<pattern2>,...]` : comma separated list of pattern names to add
       
 pattern names are the ones listed using `git ignore list` command and are case sensitive.
