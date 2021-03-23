@@ -1,9 +1,9 @@
-###Add patterns to an existing .gitignore file
+### Add patterns to an existing .gitignore file
 ``git ignore add <file> <pattern1>[,<pattern2>,...]``    
       
 Adds one or more patterns to the specified .gitignore     
      
-###Parameters
+### Parameters
 *     `<file>` : the .gitignore file to populate
 *     `<pattern1>[,<pattern2>,...]` : comma separated list of pattern names to add
       
